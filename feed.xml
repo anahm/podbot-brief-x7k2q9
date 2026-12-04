@@ -6,7 +6,7 @@
   <atom:link href="https://anahm.github.io/podbot-brief-x7k2q9/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Ali's personalized brief: Raindrop saves and the alphaXiv reading list (earlier episodes also covered AI research on X and Hacker News).</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 03 Dec 2026 09:09:00 -0800</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 04:43:00 -0800</lastBuildDate>
   <itunes:author>PodBot</itunes:author>
   <itunes:owner><itunes:name>PodBot</itunes:name></itunes:owner>
   <itunes:image href="https://anahm.github.io/podbot-brief-x7k2q9/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
+  <item>
+    <title>Friday, December 4, 2026</title>
+    <guid isPermaLink="false">podbot-brief-2026-12-04</guid>
+    <pubDate>Fri, 04 Dec 2026 06:00:00 -0800</pubDate>
+    <enclosure url="https://github.com/anahm/podbot-brief-x7k2q9/releases/download/ep-2026-12-04/2026-12-04.mp3" length="8640908" type="audio/mpeg"/>
+    <itunes:duration>00:12:00</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <description><![CDATA[<h3>Your saved reads (Raindrop)</h3><ul><li><a href="https://www.newyorker.com/humor/shouts-murmurs/i-am-a-woman-in-my-thirties-and-i-am-thriving">I Am a Woman in My Thirties, and I Am Thriving</a></li><li><a href="https://www.newyorker.com/culture/persons-of-interest/keeping-the-best-and-the-brightest-out-of-bullshit-jobs">Keeping the Best and the Brightest Out of Bullshit Jobs</a></li><li><a href="https://x.com/mhdempsey/status/2127759073512689830?a=eXfIAve5aPLnBSVSFHg&amp;s=12">A Note on Financing Compute &amp; Market Implications</a></li><li><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">Claude Code sabotage: preliminary benchmarking</a></li><li><a href="https://frontier.replit.com/throwing-headcount-at-the-problem/">Throwing Headcount at the Problem</a></li><li><a href="https://salp5.vercel.app/SALP-Letter-5-Q3-2026.pdf">SALP Letter Q</a></li><li><a href="https://www.thriveholdings.com/the-company-we-keep">The Company We Keep - Thrive Holdings</a></li></ul><h3>Papers you&#x27;re reading (alphaXiv)</h3>]]></description>
+    <content:encoded><![CDATA[<h3>Your saved reads (Raindrop)</h3><ul><li><a href="https://www.newyorker.com/humor/shouts-murmurs/i-am-a-woman-in-my-thirties-and-i-am-thriving">I Am a Woman in My Thirties, and I Am Thriving</a></li><li><a href="https://www.newyorker.com/culture/persons-of-interest/keeping-the-best-and-the-brightest-out-of-bullshit-jobs">Keeping the Best and the Brightest Out of Bullshit Jobs</a></li><li><a href="https://x.com/mhdempsey/status/2127759073512689830?a=eXfIAve5aPLnBSVSFHg&amp;s=12">A Note on Financing Compute &amp; Market Implications</a></li><li><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">Claude Code sabotage: preliminary benchmarking</a></li><li><a href="https://frontier.replit.com/throwing-headcount-at-the-problem/">Throwing Headcount at the Problem</a></li><li><a href="https://salp5.vercel.app/SALP-Letter-5-Q3-2026.pdf">SALP Letter Q</a></li><li><a href="https://www.thriveholdings.com/the-company-we-keep">The Company We Keep - Thrive Holdings</a></li></ul><h3>Papers you&#x27;re reading (alphaXiv)</h3>]]></content:encoded>
+  </item>
   <item>
     <title>Extra: Situational Awareness LP letter</title>
     <guid isPermaLink="false">podbot-brief-2026-12-03</guid>
