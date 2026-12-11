@@ -6,7 +6,7 @@
   <atom:link href="https://anahm.github.io/podbot-brief-x7k2q9/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Ali's personalized brief: Raindrop saves and the alphaXiv reading list (earlier episodes also covered AI research on X and Hacker News).</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 11 Dec 2026 00:17:34 -0800</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 04:42:50 -0800</lastBuildDate>
   <itunes:author>PodBot</itunes:author>
   <itunes:owner><itunes:name>PodBot</itunes:name></itunes:owner>
   <itunes:image href="https://anahm.github.io/podbot-brief-x7k2q9/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
+  <item>
+    <title>Friday, December 11, 2026</title>
+    <guid isPermaLink="false">podbot-brief-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 -0800</pubDate>
+    <enclosure url="https://github.com/anahm/podbot-brief-x7k2q9/releases/download/ep-2026-12-11/2026-12-11.mp3" length="10327436" type="audio/mpeg"/>
+    <itunes:duration>00:14:21</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <description><![CDATA[<h3>Your saved reads (Raindrop)</h3><ul><li><a href="http://distill.pub/2017/momentum">Why Momentum Really Works</a></li><li><a href="https://ridgerzhu.com/gpt4-scaling-ladder/">We found the real training FLOPs of GPT-4</a></li><li><a href="https://www.amplifypartners.com/blog-posts/the-anatomy-of-continual-learning">The anatomy of continual learning — Amplify Partners</a></li><li><a href="https://www.lesswrong.com/posts/2kZgma6h2epedGBtD/it-s-a-belief-cascade">It&#x27;s a Belief Cascade — LessWrong</a></li></ul><h3>Papers you&#x27;re reading (alphaXiv)</h3>]]></description>
+    <content:encoded><![CDATA[<h3>Your saved reads (Raindrop)</h3><ul><li><a href="http://distill.pub/2017/momentum">Why Momentum Really Works</a></li><li><a href="https://ridgerzhu.com/gpt4-scaling-ladder/">We found the real training FLOPs of GPT-4</a></li><li><a href="https://www.amplifypartners.com/blog-posts/the-anatomy-of-continual-learning">The anatomy of continual learning — Amplify Partners</a></li><li><a href="https://www.lesswrong.com/posts/2kZgma6h2epedGBtD/it-s-a-belief-cascade">It&#x27;s a Belief Cascade — LessWrong</a></li></ul><h3>Papers you&#x27;re reading (alphaXiv)</h3>]]></content:encoded>
+  </item>
   <item>
     <title>Extra: 10,000x effective compute at OpenAI, and what OpenAI and Anthropic say about pretraining loss</title>
     <guid isPermaLink="false">podbot-brief-2026-12-10</guid>
