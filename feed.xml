@@ -6,7 +6,7 @@
   <atom:link href="https://anahm.github.io/podbot-brief-x7k2q9/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Ali's personalized brief: Raindrop saves and the alphaXiv reading list (earlier episodes also covered AI research on X and Hacker News).</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 11 Dec 2026 04:42:50 -0800</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 04:46:07 -0800</lastBuildDate>
   <itunes:author>PodBot</itunes:author>
   <itunes:owner><itunes:name>PodBot</itunes:name></itunes:owner>
   <itunes:image href="https://anahm.github.io/podbot-brief-x7k2q9/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:block>Yes</itunes:block>
+  <item>
+    <title>Friday, December 18, 2026</title>
+    <guid isPermaLink="false">podbot-brief-2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 06:00:00 -0800</pubDate>
+    <enclosure url="https://github.com/anahm/podbot-brief-x7k2q9/releases/download/ep-2026-12-18/2026-12-18.mp3" length="8480780" type="audio/mpeg"/>
+    <itunes:duration>00:11:47</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <description><![CDATA[<h3>Your saved reads (Raindrop)</h3><ul><li>[Burning out](https://www.interconnects.ai/p/burning-out)</li><li>[Advice for new people in ML](https://www.interconnects.ai/p/advice-for-new-people-in-ml)</li></ul><h3>Papers you&#x27;re reading (alphaXiv)</h3>]]></description>
+    <content:encoded><![CDATA[<h3>Your saved reads (Raindrop)</h3><ul><li>[Burning out](https://www.interconnects.ai/p/burning-out)</li><li>[Advice for new people in ML](https://www.interconnects.ai/p/advice-for-new-people-in-ml)</li></ul><h3>Papers you&#x27;re reading (alphaXiv)</h3>]]></content:encoded>
+  </item>
   <item>
     <title>Friday, December 11, 2026</title>
     <guid isPermaLink="false">podbot-brief-2026-12-11</guid>
